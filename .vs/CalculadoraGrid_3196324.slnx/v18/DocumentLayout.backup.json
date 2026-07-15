@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\3DS\\PROF ARCI\\PRACTICA 9\\ANALISIS_RESULTADO\\CalculadoraGrid_3196324\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82189DF7-88EF-46C9-8370-A9F3CDE3831B}|CalculadoraGrid_3196324\\CalculadoraGrid_3196324.csproj|e:\\3ds\\prof arci\\practica 9\\analisis_resultado\\calculadoragrid_3196324\\calculadoragrid_3196324\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82189DF7-88EF-46C9-8370-A9F3CDE3831B}|CalculadoraGrid_3196324\\CalculadoraGrid_3196324.csproj|solutionrelative:calculadoragrid_3196324\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82189DF7-88EF-46C9-8370-A9F3CDE3831B}|CalculadoraGrid_3196324\\CalculadoraGrid_3196324.csproj|e:\\3ds\\prof arci\\practica 9\\analisis_resultado\\calculadoragrid_3196324\\calculadoragrid_3196324\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{82189DF7-88EF-46C9-8370-A9F3CDE3831B}|CalculadoraGrid_3196324\\CalculadoraGrid_3196324.csproj|solutionrelative:calculadoragrid_3196324\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82189DF7-88EF-46C9-8370-A9F3CDE3831B}|CalculadoraGrid_3196324\\CalculadoraGrid_3196324.csproj|e:\\3ds\\prof arci\\practica 9\\analisis_resultado\\calculadoragrid_3196324\\calculadoragrid_3196324\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82189DF7-88EF-46C9-8370-A9F3CDE3831B}|CalculadoraGrid_3196324\\CalculadoraGrid_3196324.csproj|solutionrelative:calculadoragrid_3196324\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 9\\ANALISIS_RESULTADO\\CalculadoraGrid_3196324\\CalculadoraGrid_3196324\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "CalculadoraGrid_3196324\\MainPage.xaml.cs",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 9\\ANALISIS_RESULTADO\\CalculadoraGrid_3196324\\CalculadoraGrid_3196324\\MainPage.xaml.cs*",
+              "RelativeToolTip": "CalculadoraGrid_3196324\\MainPage.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:14:26.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 9\\ANALISIS_RESULTADO\\CalculadoraGrid_3196324\\CalculadoraGrid_3196324\\App.xaml.cs",
+              "RelativeDocumentMoniker": "CalculadoraGrid_3196324\\App.xaml.cs",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 9\\ANALISIS_RESULTADO\\CalculadoraGrid_3196324\\CalculadoraGrid_3196324\\App.xaml.cs",
+              "RelativeToolTip": "CalculadoraGrid_3196324\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:12:13.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 9\\ANALISIS_RESULTADO\\CalculadoraGrid_3196324\\CalculadoraGrid_3196324\\MainPage.xaml",
+              "RelativeDocumentMoniker": "CalculadoraGrid_3196324\\MainPage.xaml",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 9\\ANALISIS_RESULTADO\\CalculadoraGrid_3196324\\CalculadoraGrid_3196324\\MainPage.xaml",
+              "RelativeToolTip": "CalculadoraGrid_3196324\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-15T00:10:47.083Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
